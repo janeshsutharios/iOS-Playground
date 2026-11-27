@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "type": "coin",
+    "is_active": true,
+    "is_new": false,
+    "id": "btc-bitcoin"
+  },
+  {
+    "name": "Ethereum",
+    "symbol": "ETH",
+    "type": "coin",
+    "is_active": true,
+    "is_new": false,
+    "id": "eth-ethereum"
+  },
+  {
+    "name": "Tether",
+    "symbol": "USDT",
+    "type": "token",
+    "is_active": true,
+    "is_new": false,
+    "id": "usdt-tether"
+  },
+  {
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "type": "token",
+    "is_active": true,
+    "is_new": false,
+    "id": "usdc-usd-coin"
+  },
+  {
+    "name": "Solana",
+    "symbol": "SOL",
+    "type": "coin",
+    "is_active": true,
+    "is_new": true,
+    "id": "sol-solana"
+  },
+  {
+    "name": "Cardano",
+    "symbol": "ADA",
+    "type": "coin",
+    "is_active": true,
+    "is_new": false,
+    "id": "ada-cardano"
+  },
+  {
+    "name": "Dogecoin",
+    "symbol": "DOGE",
+    "type": "coin",
+    "is_active": true,
+    "is_new": false,
+    "id": "doge-dogecoin"
+  },
+  {
+    "name": "XRP",
+    "symbol": "XRP",
+    "type": "coin",
+    "is_active": true,
+    "is_new": false,
+    "id": "xrp-xrp"
+  },
+  {
+    "name": "Polygon",
+    "symbol": "POL",
+    "type": "token",
+    "is_active": true,
+    "is_new": true,
+    "id": "pol-polygon"
+  },
+  {
+    "name": "Inactive Coin",
+    "symbol": "INACT",
+    "type": "coin",
+    "is_active": false,
+    "is_new": false,
+    "id": "inactive-coin"
+  }
+]
