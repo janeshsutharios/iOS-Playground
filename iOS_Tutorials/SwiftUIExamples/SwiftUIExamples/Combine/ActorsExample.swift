@@ -39,7 +39,7 @@ actor FoodStore {
     func fetchFoodData() async throws {
         print(currentThreadInfo("FoodStore.fetchFoodData start"))
         
-        guard let url = URL(string: "https://github.com/janeshsutharios/REST_GET_API/raw/refs/heads/main/food.json") else {
+        guard let url = URL(string: "https://raw.githubusercontent.com/janeshsutharios/iOS-Playground/main/REST_GET_API/food.json") else {
             throw URLError(.badURL)
         }
 
