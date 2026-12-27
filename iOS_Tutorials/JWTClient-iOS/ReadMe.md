@@ -146,10 +146,11 @@ JWTClient-iOS/
 ### Installation
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/JWTClient-iOS.git
+   git clone https://github.com/janeshsutharios/iOS-Playground.git
+   cd iOS-Playground/iOS_Tutorials/JWTClient-iOS
    ```
-2. Open `JWTClientPro.xcodeproj`
-3. Start local server from here https://github.com/janeshsutharios/REST_JWT_NODEJS_POC.git
+2. Open `JWTClient-iOS.xcodeproj`
+3. Follow the [local server instructions](https://github.com/janeshsutharios/Backend-Playground/tree/main/REST_JWT_NODEJS_POC) (private repository, access required).
 ```
 
 ## Testing 🧪
