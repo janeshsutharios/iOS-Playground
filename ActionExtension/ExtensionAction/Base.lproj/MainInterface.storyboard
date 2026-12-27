@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="ObA-dk-sSI">
+    <device id="retina6_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Image-->
+        <scene sceneID="7MM-of-jgj">
+            <objects>
+                <viewController title="Image" id="ObA-dk-sSI" customClass="ActionViewController" customModule="ExtensionAction" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zMn-AG-sqS">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="528"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" horizontalCompressionResistancePriority="751" verticalCompressionResistancePriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="NOA-Dm-cuz">
+                                <rect key="frame" x="0.0" y="118" width="320" height="54"/>
+                                <items>
+                                    <navigationItem id="3HJ-uW-3hn">
+                                        <barButtonItem key="leftBarButtonItem" title="Done" style="done" id="WYi-yp-eM6">
+                                            <connections>
+                                                <action selector="done" destination="ObA-dk-sSI" id="Qdu-qn-U6V"/>
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="scroll-view-1">
+                                <rect key="frame" x="0.0" y="172" width="320" height="322"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="stack-view-1">
+                                        <rect key="frame" x="16" y="16" width="288" height="275.33333333333331"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Extension Ready" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="status-label">
+                                                <rect key="frame" x="0.0" y="0.0" width="288" height="20.333333333333332"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                                <color key="textColor" systemColor="systemBlueColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="No messages from app" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="message-label">
+                                                <rect key="frame" x="0.0" y="36.333333333333343" width="288" height="20.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="test-button">
+                                                <rect key="frame" x="0.0" y="72.666666666666686" width="288" height="34.333333333333343"/>
+                                                <state key="normal" title="Test Network Request"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Test Network Request"/>
+                                                <connections>
+                                                    <action selector="testNetworkTapped" destination="ObA-dk-sSI" eventType="touchUpInside" id="test-action"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="send-message-button">
+                                                <rect key="frame" x="0.0" y="122.99999999999999" width="288" height="34.333333333333329"/>
+                                                <state key="normal" title="Send Message to App"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Send Message to App"/>
+                                                <connections>
+                                                    <action selector="sendMessageTapped" destination="ObA-dk-sSI" eventType="touchUpInside" id="send-action"/>
+                                                </connections>
+                                            </button>
+                                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="activity-indicator">
+                                                <rect key="frame" x="0.0" y="173.33333333333331" width="288" height="20"/>
+                                            </activityIndicatorView>
+                                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="Network responses will appear here..." textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="response-text-view">
+                                                <rect key="frame" x="0.0" y="209.33333333333331" width="288" height="50"/>
+                                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="fII-W6-QP9"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                            </textView>
+                                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="9ga-4F-77Z">
+                                                <rect key="frame" x="0.0" y="275.33333333333331" width="288" height="0.0"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="image-height-constraint"/>
+                                                </constraints>
+                                            </imageView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="stack-view-1" secondAttribute="bottom" constant="16" id="stack-bottom"/>
+                                    <constraint firstItem="stack-view-1" firstAttribute="leading" secondItem="scroll-view-1" secondAttribute="leading" constant="16" id="stack-leading"/>
+                                    <constraint firstItem="stack-view-1" firstAttribute="top" secondItem="scroll-view-1" secondAttribute="top" constant="16" id="stack-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="stack-view-1" secondAttribute="trailing" constant="16" id="stack-trailing"/>
+                                    <constraint firstItem="stack-view-1" firstAttribute="width" secondItem="scroll-view-1" secondAttribute="width" constant="-32" id="stack-width"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="VVe-Uw-JpX"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="VVe-Uw-JpX" firstAttribute="trailing" secondItem="NOA-Dm-cuz" secondAttribute="trailing" id="A05-Pj-hrr"/>
+                            <constraint firstItem="NOA-Dm-cuz" firstAttribute="leading" secondItem="VVe-Uw-JpX" secondAttribute="leading" id="HxO-8t-aoh"/>
+                            <constraint firstItem="scroll-view-1" firstAttribute="top" secondItem="VVe-Uw-JpX" secondAttribute="top" constant="54" id="e6l-5p-agN"/>
+                            <constraint firstItem="VVe-Uw-JpX" firstAttribute="bottom" secondItem="scroll-view-1" secondAttribute="bottom" id="scroll-bottom"/>
+                            <constraint firstItem="scroll-view-1" firstAttribute="leading" secondItem="VVe-Uw-JpX" secondAttribute="leading" id="scroll-leading"/>
+                            <constraint firstItem="scroll-view-1" firstAttribute="top" secondItem="NOA-Dm-cuz" secondAttribute="bottom" id="scroll-top"/>
+                            <constraint firstItem="VVe-Uw-JpX" firstAttribute="trailing" secondItem="scroll-view-1" secondAttribute="trailing" id="scroll-trailing"/>
+                            <constraint firstItem="NOA-Dm-cuz" firstAttribute="top" secondItem="VVe-Uw-JpX" secondAttribute="top" id="we0-1t-bgp"/>
+                        </constraints>
+                    </view>
+                    <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+                    <size key="freeformSize" width="320" height="528"/>
+                    <connections>
+                        <outlet property="activityIndicator" destination="activity-indicator" id="activity-outlet"/>
+                        <outlet property="imageView" destination="9ga-4F-77Z" id="5y6-5w-9QO"/>
+                        <outlet property="messageLabel" destination="message-label" id="message-outlet"/>
+                        <outlet property="responseTextView" destination="response-text-view" id="response-outlet"/>
+                        <outlet property="sendMessageButton" destination="send-message-button" id="send-outlet"/>
+                        <outlet property="statusLabel" destination="status-label" id="status-outlet"/>
+                        <outlet property="testButton" destination="test-button" id="test-outlet"/>
+                        <outlet property="view" destination="zMn-AG-sqS" id="Qma-de-2ek"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="X47-rx-isc" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="141" y="131"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.47843137250000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGray6Color">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
