@@ -1,0 +1,43 @@
+# Claude
+.claude/
+CLAUDE.md
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Swift Package Manager
+.build/
+*.resolved
+
+# Sensitive / secrets
+*.env
+Secrets.swift
+Secrets.plist
+**/GoogleService-Info.plist
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Fastlane
+fastlane/report.xml
+fastlane/screenshots
+fastlane/test_output
+
+# Archives & exports
+*.ipa
+*.dSYM.zip
+*.dSYM
